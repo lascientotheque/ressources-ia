@@ -80,6 +80,7 @@ Exemples d'activités:
 ## Cours
 
 * https://www.roteco.ch/fr/cours/?language=fr
+* [Préparer une première activité de programmation et de robotique](https://botstest.com/fr/roadmaps/learn/teach-coding-robotics/) : guide pour choisir une activité en classe et observer les résultats des élèves.
 
 
 ## En anglais
